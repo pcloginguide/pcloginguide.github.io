@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="band note"><p>Independent guide. Not affiliated with, endorsed by or supported by iolo.</p></div>
+<header class="band">
+  <a class="logo" href="index.html">Login Help Guide</a>
+  <nav aria-label="Main menu"><a href="index.html"{% if page.name == "index.html" %} aria-current="page"{% endif %}>Home</a><a href="blog.html"{% if page.name == "blog.html" %} aria-current="page"{% endif %}>Blog</a><a href="about.html"{% if page.name == "about.html" %} aria-current="page"{% endif %}>About us</a><a href="contact.html"{% if page.name == "contact.html" %} aria-current="page"{% endif %}>Contact us</a></nav>
+</header>
+<main>
+{{ content }}</main>
+<footer class="band"><p>This site never asks for passwords, activation keys or payments, and offers no phone or remote support. System Mechanic and iolo are trademarks of their owners, named here only to describe the software.</p><p>For account, billing or technical help, use iolo's official support page.</p></footer>
+<!-- Har page par dikhne wala code is line ke neeche lagayein -->
+
+</body>
+</html>
